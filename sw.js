@@ -1,4 +1,4 @@
-const CACHE = "option-tracker-v70";
+const CACHE = "option-tracker-v71";
 const SCOPE_URL = new URL("./", self.location.href);
 
 function scoped(path) {
